@@ -2,8 +2,6 @@
 
 ## Hello, I'm Nurul. 🌱
 
-**Explore · Build · Automate · Bloom**
-
 ---
 
 ### About me
