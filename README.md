@@ -1,4 +1,4 @@
-![bloomnurul](https://github.com/bloomnurul/bloomnurul/blob/main/banner.gif?raw=true)
+![bloomnurul](./banner.gif)
 
 ## Hello, I'm Nurul. 🌱
 
