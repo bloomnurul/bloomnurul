@@ -1,3 +1,5 @@
+![bloomnurul](https://github.com/bloomnurul/bloomnurul/blob/main/banner.gif?raw=true)
+
 ## Hello, I'm Nurul. 🌱
 
 **Explore · Build · Automate · Bloom**
