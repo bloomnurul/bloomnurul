@@ -5,17 +5,20 @@
 
 ### About me
 
-An engineer by education, a marketing operations specialist by profession, and an explorer by nature.
-
-I'm curious about technology, intelligent systems, automation and the intersection of logic and creativity.
+Engineering mindset. Curious by nature.
+Experienced in marketing automation.
+Exploring technology, intelligent systems
+and what's possible.
 
 ### Currently exploring
 
 - Artificial intelligence
 - Intelligent systems
 - Workflow automation
-- Software and technology
+- Technology exploration
 - Creative problem-solving
+- Building & experimenting
+- Continuous growth
 
 ### The Bloom Lab
 
