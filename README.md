@@ -2,27 +2,27 @@
 
 ## Hello, I'm Nurul. 🌱
 
+An engineer by education, a marketing automation specialist by profession, and an explorer by nature.
 
-### About me
-
-Engineering mindset. Curious by nature.
-Experienced in marketing automation.
-Exploring technology, intelligent systems
-and what's possible.
-
-### Currently exploring
-
-- Artificial intelligence
-- Intelligent systems
-- Workflow automation
-- Technology exploration
-- Creative problem-solving
-- Building & experimenting
-- Continuous growth
+I enjoy turning complex problems into simple, practical systems.
 
 ### The Bloom Lab
 
-This space is my digital laboratory — a place to experiment, document, build and learn beyond the boundaries of my profession.
+My digital laboratory for experimenting, building and learning at the intersection of technology, logic and creativity.
+
+### Selected Work
+
+**[PowerPoint Prompt Builder](https://bloomnurul.github.io/powerpoint-prompt-builder/)**
+
+A lightweight, platform-neutral tool that transforms presentation briefs into structured AI prompts.
+
+[View repository](https://github.com/bloomnurul/powerpoint-prompt-builder)
+
+### Currently Exploring
+
+- AI & intelligent systems
+- Workflow automation
+- Product design & development
 
 ---
 
